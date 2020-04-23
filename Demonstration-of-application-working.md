@@ -7,7 +7,6 @@ Screenshot to show the tweet is posted successfully.
 Screenshot showing the tweet posted. 
 ![Screenshot (117)](https://user-images.githubusercontent.com/60946075/80062051-aa700000-84e7-11ea-9c38-ebfe16516d19.png)
 Posting the tweet as a direct message.
-![Screenshot (122)](https://user-images.githubusercontent.com/60946075/80062600-fd968280-84e8-11ea-8564-fd6c63596b33.png)
 
 Sending it to myself (Raksha Shenoy)
 ![Screenshot (120)](https://user-images.githubusercontent.com/60946075/80062593-fbccbf00-84e8-11ea-9268-e79f41c67e58.png)
