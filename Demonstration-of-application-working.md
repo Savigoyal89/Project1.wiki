@@ -1,21 +1,22 @@
 Writing the tweet the user wants to post.  Here it is "Hi"
-![Screenshot (114)](https://user-images.githubusercontent.com/60946075/80062045-a8a63c80-84e7-11ea-802b-9b61f0c41f2a.png)
+![Screenshot (129)](https://user-images.githubusercontent.com/60946075/80170406-b5389c80-859c-11ea-832e-bf4c0424de92.png)
+
 Asking permission as to where to post the tweet. 
-![Screenshot (115)](https://user-images.githubusercontent.com/60946075/80062047-a93ed300-84e7-11ea-94c3-a9f98dd5dae8.png)
+![Screenshot (130)](https://user-images.githubusercontent.com/60946075/80170407-b5d13300-859c-11ea-93f7-7a303ae5628d.png)
 Screenshot to show the tweet is posted successfully. 
-![Screenshot (116)](https://user-images.githubusercontent.com/60946075/80062049-a9d76980-84e7-11ea-95d9-91d4b73c4c64.png)
+![Screenshot (131)](https://user-images.githubusercontent.com/60946075/80170409-b669c980-859c-11ea-9abe-5c9669096502.png)
 Screenshot showing the tweet posted. 
-![Screenshot (117)](https://user-images.githubusercontent.com/60946075/80062051-aa700000-84e7-11ea-9c38-ebfe16516d19.png)
+![Screenshot (132)](https://user-images.githubusercontent.com/60946075/80170411-b7026000-859c-11ea-9663-b5b1644406c2.png)
 Posting the tweet as a direct message.
 
 Sending it to myself (Raksha Shenoy)
-![Screenshot (120)](https://user-images.githubusercontent.com/60946075/80062593-fbccbf00-84e8-11ea-9268-e79f41c67e58.png)
+![Screenshot (133)](https://user-images.githubusercontent.com/60946075/80170513-f8930b00-859c-11ea-9a38-305b6ad43268.png)
 Screenshot showing the message is received. 
-![Screenshot (121)](https://user-images.githubusercontent.com/60946075/80062595-fc655580-84e8-11ea-9560-ed86e4b4a30f.png)
+![Screenshot (134)](https://user-images.githubusercontent.com/60946075/80170517-fa5cce80-859c-11ea-9f3e-ca2b6629ec57.png)
 When the attachment is opened we can view the tweet. 
-![Screenshot (122)](https://user-images.githubusercontent.com/60946075/80062821-739ae980-84e9-11ea-8278-4dcd443b2bc1.png)
-
+![Screenshot (135)](https://user-images.githubusercontent.com/60946075/80170520-faf56500-859c-11ea-9698-5f64bfe9d780.png)
 Viewing tweets from friends 
-![Screenshot (118)](https://user-images.githubusercontent.com/60946075/80062055-ab089680-84e7-11ea-9eeb-9fa68e657765.png)
+![Screenshot (136)](https://user-images.githubusercontent.com/60946075/80170613-35f79880-859d-11ea-9c55-132c0bb65095.png)
 Viewing the top ten tweets. 
-![Screenshot (119)](https://user-images.githubusercontent.com/60946075/80062042-a6dc7900-84e7-11ea-80cb-49a60d2bab44.png)
+
+![Screenshot (137)](https://user-images.githubusercontent.com/60946075/80170617-36902f00-859d-11ea-9d1c-28c883b0dd27.png)
