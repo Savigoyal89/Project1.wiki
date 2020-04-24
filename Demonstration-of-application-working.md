@@ -20,3 +20,6 @@ Viewing tweets from friends
 Viewing the top ten tweets. 
 
 ![Screenshot (137)](https://user-images.githubusercontent.com/60946075/80170617-36902f00-859d-11ea-9d1c-28c883b0dd27.png)
+
+
+(Note: There are two Raksha Shenoy FB accounts (one is my personal and the other one I created for this project. ))
